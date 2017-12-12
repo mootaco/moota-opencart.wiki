@@ -24,6 +24,11 @@ Plugin Moota untuk Opencart `1.7.*`.
    tampilan ini seharusnya muncul
 
    ![Instal selesai](https://i.imgur.com/20jVX0Q.png)
+   
+    Plugin ini akan memunculkan dua `extension` pada halaman admin,  
+    dengan tipe:
+      - Payment
+      - Order Totals
 
 5. Buka menu `Extensions > Extensions` melalui sidebar
 
@@ -38,6 +43,15 @@ Plugin Moota untuk Opencart `1.7.*`.
 
     ![Instal selesai](https://i.imgur.com/Jj9FzS3.png)
 
+8. Pilih tipe extension: `Order Totals`
+
+  ![Extensions > Extensions](https://i.imgur.com/L2HjWb2.png)
+
+9. Temukan ekstensi `Moota Pay: Kode Unik`, dengan mencari kata kunci: `moota`,  
+   lalu tekan tombol `Install`
+
+    ![Instal selesai](https://i.imgur.com/oDsNqSQ.png)
+
 #### Konfigurasi
 
 1. Buka menu `Extensions > Extensions` melalui sidebar
@@ -51,13 +65,13 @@ Plugin Moota untuk Opencart `1.7.*`.
 3. Temukan ekstensi Moota Pay, dengan mencari kata kunci: `moota`,  
    lalu tekan tombol `Edit`
 
-    ![Instal selesai](https://i.imgur.com/iCbZzkB.png)
+    ![Edit](https://i.imgur.com/iCbZzkB.png)
 
 4. Anda hanya perlu merubah setting `*API Key`, dan API Key ini dapat anda  
    temukan di: https://app.moota.co/settings?tab=api,  
    setelah anda selesai, tekan tombol `Save` pada pojok kanan atas
 
-    ![Instal selesai](https://i.imgur.com/25gANJw.png)
+    ![API Key](https://i.imgur.com/1pHAeGP.png)
 
 ---
 
